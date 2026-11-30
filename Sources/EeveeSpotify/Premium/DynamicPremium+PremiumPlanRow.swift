@@ -13,8 +13,8 @@ func getPremiumPlanBadge() throws -> Data {
 func getPremiumPlanRowData(originalPremiumPlanRow: PremiumPlanRow) throws -> Data {
     var premiumPlanRow = originalPremiumPlanRow
     
-    premiumPlanRow.planName = "EeveeSpotify"
-    premiumPlanRow.planIdentifier = "Eevee"
+    premiumPlanRow.planName = "Individual"
+    premiumPlanRow.planIdentifier = "Individual"
     premiumPlanRow.colorCode = "#ef102a"
     
     return try premiumPlanRow.serializedData()
@@ -28,8 +28,8 @@ func getPlanOverviewData() throws -> Data {
         }
         $0.subscription = SpotifyPlan.SubscriptionInfo.with {
             $0.planVariant = 2
-            $0.planName = "EeveeSpotify"
-            $0.planCategory = "Eevee"
+            $0.planName = "Individual"
+            $0.planCategory = "Individual"
             $0.colorCode = "#ef102a"
             $0.features = [
                 SpotifyPlan.Feature.with {
